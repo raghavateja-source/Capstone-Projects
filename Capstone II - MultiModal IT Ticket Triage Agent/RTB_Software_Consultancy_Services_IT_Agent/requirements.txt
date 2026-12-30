@@ -1,0 +1,15 @@
+# Core dependencies (local-default, 8GB RAM friendly, Mac/Windows/Linux, zero paid APIs required)
+pillow>=10.0.0
+pydantic>=2.5.0
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+streamlit>=1.32.0
+
+# Optional local enhancers (install only if needed; app works gracefully without them)
+# pytesseract>=0.3.10     # macOS: 'brew install tesseract' (see docs/TESSERACT_SETUP.md)
+# easyocr>=1.7.1          # optional alternative OCR
+# faiss-cpu>=1.8.0        # optional vector index for 16GB profile
+
+# Cloud API Mode uses Python's built-in urllib.request (env-var-only: GEMINI_API_KEY or OPENAI_API_KEY)

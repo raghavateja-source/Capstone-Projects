@@ -1,0 +1,27 @@
+{
+  "LT-8841": {
+    "os": "Windows 11 Pro",
+    "department": "Core Platform Engineering",
+    "recent_auto_fixes_7d": 0
+  },
+  "LT-9013": {
+    "os": "Windows 11 Pro",
+    "department": "Core Platform Engineering",
+    "recent_auto_fixes_7d": 1
+  },
+  "LT-9901": {
+    "os": "Windows 11 Pro",
+    "department": "SRE Operations",
+    "recent_auto_fixes_7d": 3
+  },
+  "DT-3310": {
+    "os": "Windows 10 LTSC",
+    "department": "Production Release War Room",
+    "recent_auto_fixes_7d": 0
+  },
+  "LT-5022": {
+    "os": "macOS 15",
+    "department": "Finance",
+    "recent_auto_fixes_7d": 0
+  }
+}

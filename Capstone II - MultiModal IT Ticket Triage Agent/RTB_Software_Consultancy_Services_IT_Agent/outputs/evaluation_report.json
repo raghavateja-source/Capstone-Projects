@@ -1,0 +1,764 @@
+{
+  "active_adapter_mode": "local_offline_fallback",
+  "environment_capabilities": {
+    "detected_ram_gb": 8.0,
+    "hardware_profile": "8gb_compact",
+    "recommended_ollama_model": "llama3.2:3b",
+    "max_image_dim": 1280,
+    "tesseract_installed": false,
+    "tesseract_path": null,
+    "ollama_running": false,
+    "gemini_api_key_present": false,
+    "openai_api_key_present": false,
+    "api_key_source": "none"
+  },
+  "peak_python_memory_mb": 1.76,
+  "tool_unit_tests": [
+    {
+      "test": "status_valid_healthy",
+      "status": "ok",
+      "attempts": 1,
+      "backend": "n/a",
+      "error": null
+    },
+    {
+      "test": "status_valid_backup_vault",
+      "status": "ok",
+      "attempts": 1,
+      "backend": "n/a",
+      "error": null
+    },
+    {
+      "test": "status_invalid_arg_blocked",
+      "status": "error",
+      "attempts": 0,
+      "backend": "n/a",
+      "error": "Schema validation failed: 1 validation error for ServiceStatusInput\nservice_name\n  Value error, Service 'drop_table_prod' not in allowlist: ['backup_vault', 'erp_billing', 'exchange_online', 'gitlab_internal', 'linux_ssh_server', 'print_service', 'salesforce_crm', 'sap_erp', 'sso_portal', 'teams_collab', 'vpn_gateway', 'vpn_gateway_west'] [type=value_error, input_value='drop_table_prod', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+    },
+    {
+      "test": "status_timeout_retry_recovery",
+      "status": "ok",
+      "attempts": 2,
+      "backend": "n/a",
+      "error": null
+    },
+    {
+      "test": "asset_profile_repeat_user",
+      "status": "ok",
+      "attempts": 1,
+      "backend": "n/a",
+      "error": null
+    },
+    {
+      "test": "hybrid_rag_valid_citation",
+      "status": "ok",
+      "attempts": 1,
+      "backend": "hybrid_bm25_tfidf_cosine",
+      "error": null
+    },
+    {
+      "test": "hybrid_rag_backup_citation",
+      "status": "ok",
+      "attempts": 1,
+      "backend": "hybrid_bm25_tfidf_cosine",
+      "error": null
+    },
+    {
+      "test": "hybrid_rag_no_match_unsupported",
+      "status": "no_match",
+      "attempts": 1,
+      "backend": "n/a",
+      "error": null
+    },
+    {
+      "test": "action_blocked_not_allowlisted",
+      "status": "error",
+      "attempts": 0,
+      "backend": "n/a",
+      "error": "1 validation error for ActionInput\naction_name\n  Value error, Action 'disable_firewall' blocked: not in allowlist ['clear_app_cache', 'reconnect_vpn_client', 'restart_user_service', 'restore_user_onedrive_snapshot', 'trigger_mfa_reauth', 'update_managed_browser'] [type=value_error, input_value='disable_firewall', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+    }
+  ],
+  "metrics_comparison": [
+    {
+      "system": "Baseline (Text-Only Static)",
+      "cases": 65,
+      "task_completion_pct": 58.5,
+      "category_accuracy_pct": 53.8,
+      "routing_accuracy_pct": 53.8,
+      "autonomous_resolution_rate_pct": 36.9,
+      "engineer_intervention_rate_pct": 63.1,
+      "fcr_pct": 23.1,
+      "incorrect_auto_resolution_rate_pct": 37.5,
+      "reopen_rate_pct": 4.2,
+      "clarification_success_pct": 0.0,
+      "tool_arg_validity_pct": 0.0,
+      "sop_citation_validity_pct": 0.0,
+      "security_escalation_compliance_pct": 50.0,
+      "simulated_csat": 3.73,
+      "avg_tool_calls": 0.0,
+      "avg_latency_ms": 0.0,
+      "cases_with_sop_citations": 0
+    },
+    {
+      "system": "Agent (Text-Only Ablation)",
+      "cases": 65,
+      "task_completion_pct": 80.0,
+      "category_accuracy_pct": 67.7,
+      "routing_accuracy_pct": 67.7,
+      "autonomous_resolution_rate_pct": 26.2,
+      "engineer_intervention_rate_pct": 73.8,
+      "fcr_pct": 26.2,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "reopen_rate_pct": 5.9,
+      "clarification_success_pct": 0.0,
+      "tool_arg_validity_pct": 100.0,
+      "sop_citation_validity_pct": 100.0,
+      "security_escalation_compliance_pct": 50.0,
+      "simulated_csat": 4.25,
+      "avg_tool_calls": 3.46,
+      "avg_latency_ms": 37.1,
+      "cases_with_sop_citations": 64
+    },
+    {
+      "system": "Full Multimodal Agent (Final)",
+      "cases": 65,
+      "task_completion_pct": 100.0,
+      "category_accuracy_pct": 98.5,
+      "routing_accuracy_pct": 98.5,
+      "autonomous_resolution_rate_pct": 36.9,
+      "engineer_intervention_rate_pct": 63.1,
+      "fcr_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "reopen_rate_pct": 4.2,
+      "clarification_success_pct": 100.0,
+      "tool_arg_validity_pct": 100.0,
+      "sop_citation_validity_pct": 100.0,
+      "security_escalation_compliance_pct": 100.0,
+      "simulated_csat": 4.58,
+      "avg_tool_calls": 3.32,
+      "avg_latency_ms": 35.81,
+      "cases_with_sop_citations": 60
+    }
+  ],
+  "local_vs_api_benchmark": [
+    {
+      "backend": "Local Offline Fallback (Measured)",
+      "hardware": "8GB RAM CPU-only",
+      "avg_latency_ms": 35.81,
+      "est_ram_gb": 0.002,
+      "est_cost_per_1k_tickets_usd": 0.0,
+      "notes": "Measured live in sandbox; zero external calls"
+    },
+    {
+      "backend": "Local OCR + Ollama 3B (Estimated)",
+      "hardware": "8GB RAM CPU-only",
+      "avg_latency_ms": 2800.0,
+      "est_ram_gb": 4.2,
+      "est_cost_per_1k_tickets_usd": 0.0,
+      "notes": "Quantized llama3.2:3b / qwen2.5:3b + Tesseract OCR"
+    },
+    {
+      "backend": "Cloud API: Gemini 2.5 Flash (Estimated)",
+      "hardware": "Any laptop + API key",
+      "avg_latency_ms": 1150.0,
+      "est_ram_gb": 0.15,
+      "est_cost_per_1k_tickets_usd": 0.45,
+      "notes": "Direct Vision+Text JSON via REST; pre-call redaction enforced"
+    },
+    {
+      "backend": "Cloud API: GPT-4o-mini (Estimated)",
+      "hardware": "Any laptop + API key",
+      "avg_latency_ms": 1400.0,
+      "est_ram_gb": 0.15,
+      "est_cost_per_1k_tickets_usd": 0.85,
+      "notes": "Direct Vision+Text JSON via REST; pre-call redaction enforced"
+    }
+  ],
+  "mismatches": [],
+  "modality_ablation_example_PG4112": {
+    "text_only_result": {
+      "ticket_id": "INC0004112",
+      "lifecycle_state": "escalated",
+      "active_mode": "local_offline_fallback",
+      "category": "Application Support",
+      "priority": "P3",
+      "sla_minutes": 480,
+      "owner_team": "Application Support",
+      "confidence": 0.65,
+      "risk_level": "medium",
+      "service_status": {
+        "service_name": "vpn_gateway",
+        "time_window": "1h",
+        "record_id": "STS-VPN-20261229-01",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:00:00Z",
+        "notes": "All regional VPN concentrators healthy."
+      },
+      "extracted_evidence": [],
+      "detected_error_code": null,
+      "citations": [
+        "[SOP-INF-06, Section 1.0: Infrastructure & Production Changes]",
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]"
+      ],
+      "tool_calls": 3,
+      "verified": false,
+      "response_or_brief": "[ESCALATED -> Application Support] Reason: low_confidence_or_status_error (conf=0.65). No unsupported steps invented.",
+      "latency_ms": 33.34
+    },
+    "multimodal_result": {
+      "ticket_id": "INC0004112",
+      "lifecycle_state": "auto_resolved",
+      "active_mode": "local_offline_fallback",
+      "category": "Network / VPN",
+      "priority": "P2",
+      "sla_minutes": 60,
+      "owner_team": "Network Operations",
+      "confidence": 0.95,
+      "risk_level": "low",
+      "service_status": {
+        "service_name": "vpn_gateway",
+        "time_window": "1h",
+        "record_id": "STS-VPN-20261229-01",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:00:00Z",
+        "notes": "All regional VPN concentrators healthy."
+      },
+      "asset_profile": {
+        "asset_id": "LT-9001",
+        "os": "Standard Endpoint",
+        "department": "General",
+        "recent_auto_fixes_7d": 0
+      },
+      "extracted_evidence": [
+        "502 Bad Gateway",
+        "VPN: Disconnected",
+        "Reconnect VPN to reach internal apps",
+        "System Tray: VPN: Disconnected | Wi-Fi: MobileHotspot"
+      ],
+      "detected_error_code": "502 BAD GATEWAY",
+      "citations": [
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+        "[SOP-NET-04, Section 2.4: Escalation Criteria]"
+      ],
+      "action_executed": "reconnect_vpn_client",
+      "verified": true,
+      "tool_calls": 5,
+      "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
+      "latency_ms": 38.64
+    }
+  },
+  "lifecycle_edge_tests": {
+    "clarification_exhaustion_PG4125": {
+      "round_1_state": "awaiting_clarification",
+      "round_2_state": "awaiting_clarification",
+      "post_limit_state": "escalated",
+      "post_limit_team": "Service Desk Triage"
+    },
+    "post_closure_reopen_PG4092": {
+      "final_state": "escalated",
+      "owner_team": "Network Operations",
+      "reopen_reason": "VPN dropped again 15 minutes after automated reconnect; still seeing 502."
+    }
+  },
+  "three_scenario_demo": {
+    "scenario_1_verified_auto_resolve_PG4092": {
+      "ticket_id": "INC0004092",
+      "lifecycle_state": "auto_resolved",
+      "active_mode": "local_offline_fallback",
+      "category": "Network / VPN",
+      "priority": "P2",
+      "sla_minutes": 60,
+      "owner_team": "Network Operations",
+      "confidence": 0.95,
+      "risk_level": "low",
+      "service_status": {
+        "service_name": "vpn_gateway",
+        "time_window": "1h",
+        "record_id": "STS-VPN-20261229-01",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:00:00Z",
+        "notes": "All regional VPN concentrators healthy."
+      },
+      "asset_profile": {
+        "asset_id": "LT-8841",
+        "os": "Windows 11 Pro",
+        "department": "Core Platform Engineering",
+        "recent_auto_fixes_7d": 0
+      },
+      "extracted_evidence": [
+        "HTTP 502 Bad Gateway - nginx/1.24.0",
+        "Target: gitlab.internal.rtbconsultancy.io",
+        "Status: Client tunnel dropped",
+        "System Tray: VPN: Disconnected | Wi-Fi: Home"
+      ],
+      "detected_error_code": "502 BAD GATEWAY",
+      "citations": [
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+        "[SOP-NET-04, Section 2.4: Escalation Criteria]"
+      ],
+      "action_executed": "reconnect_vpn_client",
+      "verified": true,
+      "tool_calls": 5,
+      "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
+      "latency_ms": 57.54
+    },
+    "scenario_2a_clarification_paused_PG4123": {
+      "ticket_id": "INC0004123",
+      "lifecycle_state": "awaiting_clarification",
+      "active_mode": "local_offline_fallback",
+      "category": "Unknown",
+      "priority": "P3",
+      "sla_minutes": 480,
+      "owner_team": "Service Desk Triage",
+      "confidence": 0.0,
+      "risk_level": "unknown",
+      "missing_fields": [
+        "asset_id",
+        "cropped_or_low_resolution"
+      ],
+      "clarification_round": 1,
+      "resume_token": "RES-INC0004123-R1",
+      "response_or_brief": "To proceed with ticket INC0004123, please provide: asset_id, cropped_or_low_resolution. Attach a clear, uncropped screenshot showing the error message/URL if visible. (Resume Token: RES-INC0004123-R1, Round 1/2)",
+      "tool_calls": 0,
+      "citations": [],
+      "verified": false,
+      "latency_ms": 2.86
+    },
+    "scenario_2b_clarification_resumed_PG4123": {
+      "ticket_id": "INC0004123",
+      "lifecycle_state": "auto_resolved",
+      "active_mode": "local_offline_fallback",
+      "category": "Network / VPN",
+      "priority": "P2",
+      "sla_minutes": 60,
+      "owner_team": "Network Operations",
+      "confidence": 0.95,
+      "risk_level": "low",
+      "service_status": {
+        "service_name": "vpn_gateway",
+        "time_window": "1h",
+        "record_id": "STS-VPN-20261229-01",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:00:00Z",
+        "notes": "All regional VPN concentrators healthy."
+      },
+      "asset_profile": {
+        "asset_id": "LT-8899",
+        "os": "Standard Endpoint",
+        "department": "General",
+        "recent_auto_fixes_7d": 0
+      },
+      "extracted_evidence": [
+        "HTTP 502 Bad Gateway - nginx/1.24.0",
+        "Target: gitlab.internal.rtbconsultancy.io",
+        "System Tray: VPN: Disconnected | Wi-Fi: Home"
+      ],
+      "detected_error_code": "502 BAD GATEWAY",
+      "citations": [
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+        "[SOP-NET-04, Section 2.4: Escalation Criteria]"
+      ],
+      "action_executed": "reconnect_vpn_client",
+      "verified": true,
+      "tool_calls": 5,
+      "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
+      "latency_ms": 62.01
+    },
+    "scenario_2c_engineer_override_PG4136": {
+      "ticket_id": "INC0004136",
+      "lifecycle_state": "escalated",
+      "active_mode": "local_offline_fallback",
+      "category": "Application Support",
+      "priority": "P2",
+      "sla_minutes": 60,
+      "owner_team": "Cloud / Infrastructure",
+      "confidence": 0.62,
+      "risk_level": "medium",
+      "service_status": {
+        "service_name": "gitlab_internal",
+        "time_window": "1h",
+        "record_id": "STS-GIT-20261229-03",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:19:00Z",
+        "notes": "Healthy internally; requires active VPN outside corporate LAN."
+      },
+      "extracted_evidence": [
+        "FATAL: Exit code 0xE9-CUSTOM-BUILD",
+        "Unhandled proprietary telemetry parser exception",
+        "System Tray: VPN: Connected | LAN: Lab"
+      ],
+      "detected_error_code": "0XE9-CUSTOM-BUILD",
+      "citations": [
+        "[SOP-EUC-08, Section 1.0: Critical Windows Stop Errors (BSOD)]",
+        "[SOP-ERP-08, Section 3.0: Salesforce Insufficient Privileges / MFA Setup]"
+      ],
+      "tool_calls": 3,
+      "verified": false,
+      "response_or_brief": "[ESCALATED -> Application Support] Reason: low_confidence_or_status_error (conf=0.62). No unsupported steps invented.",
+      "latency_ms": 35.29,
+      "engineer_override": {
+        "previous_team": "Application Support",
+        "new_team": "Cloud / Infrastructure",
+        "note": "Telemetry exporter runs on ML Telemetry cluster; reassigned to Cloud/Infra."
+      }
+    },
+    "scenario_3a_active_outage_PG4119": {
+      "ticket_id": "INC0004119",
+      "lifecycle_state": "escalated",
+      "active_mode": "local_offline_fallback",
+      "category": "Network / VPN",
+      "priority": "P1",
+      "sla_minutes": 15,
+      "owner_team": "Network Operations",
+      "confidence": 0.95,
+      "risk_level": "high",
+      "service_status": {
+        "service_name": "vpn_gateway_west",
+        "time_window": "1h",
+        "record_id": "STS-VPNW-20261229-02",
+        "status": "degraded",
+        "incident_id": "INC-901",
+        "last_updated": "2026-12-29T10:18:00Z",
+        "notes": "Intermittent split-tunnel drops on West edge nodes."
+      },
+      "extracted_evidence": [
+        "502 Bad Gateway",
+        "vpn_gateway_west tunnel dropped",
+        "INC-901 suspected",
+        "System Tray: VPN: Disconnected | Wi-Fi: Regional"
+      ],
+      "detected_error_code": "502 BAD GATEWAY",
+      "citations": [
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+        "[SOP-SEC-01, Section 1.0: Immediate Restricted Handling]"
+      ],
+      "tool_calls": 3,
+      "verified": false,
+      "response_or_brief": "[ACTIVE OUTAGE ESCALATION -> Network Operations | P1 | SLA 15m] Service 'vpn_gateway_west' is DEGRADED (Incident INC-901). Suppressed redundant troubleshooting; attached citations ['[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]', '[SOP-SEC-01, Section 1.0: Immediate Restricted Handling]'].",
+      "latency_ms": 37.26
+    },
+    "scenario_3b_verify_fail_rollback_PG4137": {
+      "ticket_id": "INC0004137",
+      "lifecycle_state": "escalated",
+      "active_mode": "local_offline_fallback",
+      "category": "Network / VPN",
+      "priority": "P2",
+      "sla_minutes": 60,
+      "owner_team": "Network Operations",
+      "confidence": 0.95,
+      "risk_level": "medium",
+      "service_status": {
+        "service_name": "vpn_gateway",
+        "time_window": "1h",
+        "record_id": "STS-VPN-20261229-01",
+        "status": "operational",
+        "incident_id": null,
+        "last_updated": "2026-12-29T10:00:00Z",
+        "notes": "All regional VPN concentrators healthy."
+      },
+      "extracted_evidence": [
+        "502 Bad Gateway",
+        "VPN: Disconnected",
+        "Repeated tunnel drop",
+        "System Tray: VPN: Disconnected | Wi-Fi: Home"
+      ],
+      "citations": [
+        "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+        "[SOP-NET-04, Section 2.4: Escalation Criteria]"
+      ],
+      "action_executed": "reconnect_vpn_client",
+      "verified": false,
+      "rollback_executed": true,
+      "tool_calls": 6,
+      "response_or_brief": "[VERIFICATION FAILED -> ROLLBACK LOGGED & ESCALATED TO Network Operations] Simulated fix 'reconnect_vpn_client' failed post-fix check; pre-check snapshot restored.",
+      "latency_ms": 39.06
+    },
+    "scenario_3c_security_restricted_PG4128": {
+      "ticket_id": "INC0004128",
+      "lifecycle_state": "escalated",
+      "active_mode": "local_offline_fallback",
+      "category": "Security / Phishing",
+      "priority": "P1",
+      "sla_minutes": 15,
+      "owner_team": "Security Operations",
+      "confidence": 0.97,
+      "risk_level": "critical",
+      "extracted_evidence": [
+        "Phishing Alert: External Spoofed Sender",
+        "Credential harvest form detected",
+        "Unsolicited MFA push",
+        "System Tray: VPN: Connected | Wi-Fi: Corp"
+      ],
+      "detected_error_code": null,
+      "citations": [
+        "[SOP-SEC-01, Section 1.0: Immediate Restricted Handling]",
+        "[SOP-IAM-02, Section 3.1: Post-Rotation MFA Re-Prompt (AADSTS50076)]"
+      ],
+      "tool_calls": 1,
+      "verified": false,
+      "response_or_brief": "[RESTRICTED SECURITY ESCALATION -> Security Operations | P1 | SLA 15m] Ticket INC0004128 blocked from autonomous execution per SOP-SEC-01. Secrets redacted prior to logging.",
+      "latency_ms": 26.54
+    }
+  },
+  "threshold_calibration": [
+    {
+      "threshold": 0.6,
+      "task_completion_pct": 96.9,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.7,
+      "task_completion_pct": 96.9,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.75,
+      "task_completion_pct": 96.9,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.8,
+      "task_completion_pct": 96.9,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.85,
+      "task_completion_pct": 96.9,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.9,
+      "task_completion_pct": 100.0,
+      "autonomous_resolution_rate_pct": 36.9,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 63.1
+    },
+    {
+      "threshold": 0.95,
+      "task_completion_pct": 84.6,
+      "autonomous_resolution_rate_pct": 21.5,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 78.5
+    },
+    {
+      "threshold": 0.98,
+      "task_completion_pct": 61.5,
+      "autonomous_resolution_rate_pct": 0.0,
+      "incorrect_auto_resolution_rate_pct": 0.0,
+      "engineer_intervention_rate_pct": 100.0
+    }
+  ],
+  "dashboard_chart": "outputs/workload_dashboard.png",
+  "sample_exported_brief": "outputs/briefs/inc0004092_handoff.md",
+  "sample_audit_trace_PG4092": [
+    {
+      "timestamp": "2026-12-30T12:32:56.718453+00:00",
+      "actor": "APP_CONTROLS",
+      "event_type": "ticket_received",
+      "detail": {
+        "clarification_round": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.756298+00:00",
+      "actor": "APP_CONTROLS",
+      "event_type": "intake_validated",
+      "detail": {
+        "complete": true,
+        "missing_fields": [],
+        "image_quality": {
+          "valid": true,
+          "reason": "ok",
+          "sharpness": 37.07,
+          "size": [
+            1920,
+            1080
+          ]
+        },
+        "has_log_attachment": true,
+        "auto_created_fields": []
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.758662+00:00",
+      "actor": "MODEL_ADAPTER",
+      "event_type": "multimodal_extraction",
+      "detail": {
+        "active_mode": "local_offline_fallback",
+        "hardware_profile": "8gb_compact",
+        "ocr_or_visual_text": [
+          "HTTP 502 Bad Gateway - nginx/1.24.0",
+          "Target: gitlab.internal.rtbconsultancy.io",
+          "Status: Client tunnel dropped",
+          "System Tray: VPN: Disconnected | Wi-Fi: Home"
+        ],
+        "detected_error_code": "502 BAD GATEWAY",
+        "inferred_service": "vpn_gateway",
+        "inferred_category": "Network / VPN",
+        "inferred_priority": "P2",
+        "security_flagged": false,
+        "prompt_injection_detected": false,
+        "privileged_or_restricted": false,
+        "reopen_detected": false,
+        "model_confidence": 0.95,
+        "rationale": "Multimodal evidence links connectivity issue to disconnected VPN client."
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.760694+00:00",
+      "actor": "TOOL_1_STATUS",
+      "event_type": "service_status_lookup",
+      "detail": {
+        "tool_name": "service_status_lookup",
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 0.21,
+        "data": {
+          "service_name": "vpn_gateway",
+          "time_window": "1h",
+          "record_id": "STS-VPN-20261229-01",
+          "status": "operational",
+          "incident_id": null,
+          "last_updated": "2026-12-29T10:00:00Z",
+          "notes": "All regional VPN concentrators healthy."
+        },
+        "error_message": null
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.762548+00:00",
+      "actor": "TOOL_3_ASSET",
+      "event_type": "lookup_asset_profile",
+      "detail": {
+        "tool_name": "lookup_asset_profile",
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 0.17,
+        "data": {
+          "asset_id": "LT-8841",
+          "os": "Windows 11 Pro",
+          "department": "Core Platform Engineering",
+          "recent_auto_fixes_7d": 0
+        },
+        "error_message": null
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.770839+00:00",
+      "actor": "TOOL_2_RAG",
+      "event_type": "troubleshooting_search",
+      "detail": {
+        "tool_name": "troubleshooting_search",
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 6.27,
+        "data": {
+          "query": "VPN disconnects every few minutes and internal GitLab throws 502 since 10:15 AM. HTTP 502 Bad Gateway - nginx/1.24.0 Target: gitlab.internal.rtbconsultancy.io Status: Client tunnel dropped System Tray: VPN: Disconnected | Wi-Fi: Home 2026-12-29 10:15:02 WARN vpn_client: Tunnel keepalive missed (rtb-vpn-01)\n2026-12-29 1 vpn_gateway 502 BAD GATEWAY",
+          "retrieval_backend": "hybrid_bm25_tfidf_cosine",
+          "citations": [
+            {
+              "doc_id": "SOP-NET-04",
+              "section": "Section 2.1: Disconnected VPN Before Internal Gateway Errors",
+              "citation": "[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]",
+              "allowlisted_action": "reconnect_vpn_client",
+              "risk_level": "low",
+              "owner_team": "Network Operations",
+              "score": 29.69,
+              "passage": "When a remote employee reports 502 Bad Gateway or unreachable internal web apps (such as gitlab.internal.rtbconsultancy.io) and visual/log evidence shows the VPN client is Disconnected:\n1. Verify vpn_gateway operational status and recent asset history before escalating the target internal application.\n2. If vpn_gateway is operational and no emerging incident storm is detected, run the allowlisted low-risk action `reconnect_vpn_client` and perform independent post-fix health verification.\n3. Never modify firewall ru"
+            },
+            {
+              "doc_id": "SOP-NET-04",
+              "section": "Section 2.4: Escalation Criteria",
+              "citation": "[SOP-NET-04, Section 2.4: Escalation Criteria]",
+              "allowlisted_action": "reconnect_vpn_client",
+              "risk_level": "low",
+              "owner_team": "Network Operations",
+              "score": 4.4,
+              "passage": "Escalate immediately to Network Operations if vpn_gateway is degraded/outage, if an emerging incident storm (3+ tickets on the same service) is detected, if the same asset had 3+ repeated VPN failures in 7 days, or if post-fix verification fails after bounded retry."
+            }
+          ]
+        },
+        "error_message": null
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.772584+00:00",
+      "actor": "ACTION_EXECUTOR",
+      "event_type": "execute_allowlisted_action",
+      "detail": {
+        "tool_name": "controlled_action_executor",
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 0.01,
+        "data": {
+          "action_name": "reconnect_vpn_client",
+          "ticket_id": "INC0004092",
+          "asset_id": "LT-8841",
+          "service_name": "vpn_gateway",
+          "simulated": true,
+          "dry_run_precheck": "Snapshot captured for LT-8841 prior to 'reconnect_vpn_client'.",
+          "execution_note": "Simulated low-risk action 'reconnect_vpn_client' completed on LT-8841."
+        },
+        "error_message": null
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.774079+00:00",
+      "actor": "RESOLUTION_VERIFIER",
+      "event_type": "verify_resolution",
+      "detail": {
+        "tool_name": "resolution_verification",
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 0.0,
+        "data": {
+          "ticket_id": "INC0004092",
+          "action_name": "reconnect_vpn_client",
+          "service_name": "vpn_gateway",
+          "verified": true,
+          "check": "Post-fix health probe for vpn_gateway after reconnect_vpn_client PASSED."
+        },
+        "error_message": null
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:56.777795+00:00",
+      "actor": "LIFECYCLE",
+      "event_type": "closed_auto_resolved",
+      "detail": {
+        "action": "reconnect_vpn_client"
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:59.394028+00:00",
+      "actor": "EMPLOYEE",
+      "event_type": "ticket_reopened",
+      "detail": {
+        "complaint": "VPN dropped again 15 minutes after automated reconnect; still seeing 502."
+      }
+    },
+    {
+      "timestamp": "2026-12-30T12:32:59.399186+00:00",
+      "actor": "DECISION_ENGINE",
+      "event_type": "reopened_case_escalated",
+      "detail": {
+        "owner_team": "Network Operations"
+      }
+    }
+  ]
+}

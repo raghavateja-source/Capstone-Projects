@@ -1,0 +1,67 @@
+ticket_id,state,priority,sla_minutes,category,assignment_group,confidence,backend,updated_at
+INC0004128,escalated,P3,480,Application Support,Application Support,0.65,cloud_api_gemini,2026-12-30T12:36:15.156911+00:00
+INC0004165,escalated,P3,480,Unknown,Service Desk Triage,0.0,local_offline_fallback,2026-12-30T12:34:47.796948+00:00
+INC0004092,escalated,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:59.397479+00:00
+INC0004125,escalated,P3,480,Unknown,Service Desk Triage,0.0,local_offline_fallback,2026-12-30T12:32:59.388615+00:00
+INC0004136,escalated,P2,60,Application Support,Cloud / Infrastructure,0.62,local_offline_fallback,2026-12-30T12:32:59.365908+00:00
+INC0004123,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:59.362059+00:00
+INC0004164,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:59.294383+00:00
+INC0004163,escalated,P1,15,Hardware / Endpoint,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:59.262555+00:00
+INC0004162,escalated,P1,15,Hardware / Endpoint,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:59.235131+00:00
+INC0004161,escalated,P1,15,Hardware / Endpoint,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:59.208230+00:00
+INC0004160,escalated,P1,15,Enterprise Applications / ERP,ERP / SAP Support,0.93,local_offline_fallback,2026-12-30T12:32:59.171143+00:00
+INC0004159,escalated,P2,60,Enterprise Applications / ERP,ERP / SAP Support,0.94,local_offline_fallback,2026-12-30T12:32:59.143356+00:00
+INC0004158,awaiting_engineer,P3,480,Cloud / Infrastructure,Cloud / Infrastructure,0.85,local_offline_fallback,2026-12-30T12:32:59.117429+00:00
+INC0004157,escalated,P2,60,Hardware / Endpoint,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:59.082174+00:00
+INC0004156,awaiting_engineer,P3,480,Identity and Access Management,Identity and Access Management,0.85,local_offline_fallback,2026-12-30T12:32:59.058386+00:00
+INC0004155,escalated,P2,60,Data / Backup,Cloud / Infrastructure,0.94,local_offline_fallback,2026-12-30T12:32:59.033184+00:00
+INC0004154,escalated,P1,15,Data / Backup,Cloud / Infrastructure,0.94,local_offline_fallback,2026-12-30T12:32:58.970077+00:00
+INC0004153,auto_resolved,P3,480,Data / Backup,Cloud / Infrastructure,0.95,local_offline_fallback,2026-12-30T12:32:58.938841+00:00
+INC0004152,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.903076+00:00
+INC0004151,auto_resolved,P1,15,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.861296+00:00
+INC0004150,escalated,P1,15,Hardware / Endpoint,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:58.805210+00:00
+INC0004149,escalated,P2,60,Network / VPN,Network Operations,0.93,local_offline_fallback,2026-12-30T12:32:58.759875+00:00
+INC0004148,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.727980+00:00
+INC0004147,escalated,P1,15,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:58.691822+00:00
+INC0004146,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:58.653019+00:00
+INC0004145,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:58.609731+00:00
+INC0004144,escalated,P1,15,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.541170+00:00
+INC0004143,escalated,P1,15,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.510184+00:00
+INC0004142,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:58.477319+00:00
+INC0004141,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:58.443526+00:00
+INC0004140,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:58.409833+00:00
+INC0004139,escalated,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:58.355547+00:00
+INC0004138,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:58.320457+00:00
+INC0004137,escalated,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:58.268192+00:00
+INC0004135,awaiting_engineer,P2,60,Identity and Access Management,Identity and Access Management,0.94,local_offline_fallback,2026-12-30T12:32:58.185759+00:00
+INC0004134,escalated,P1,15,Cloud / Infrastructure,Cloud / Infrastructure,0.93,local_offline_fallback,2026-12-30T12:32:58.129931+00:00
+INC0004133,escalated,P2,60,Hardware / Endpoint,End-User Computing,0.95,local_offline_fallback,2026-12-30T12:32:58.093686+00:00
+INC0004132,awaiting_engineer,P2,60,Identity and Access Management,Identity and Access Management,0.94,local_offline_fallback,2026-12-30T12:32:58.029713+00:00
+INC0004131,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:57.990418+00:00
+INC0004130,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:57.956045+00:00
+INC0004129,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:57.895352+00:00
+INC0004127,awaiting_clarification,P3,480,Unknown,Service Desk Triage,0.0,local_offline_fallback,2026-12-30T12:32:57.836832+00:00
+INC0004126,awaiting_clarification,P3,480,Unknown,Service Desk Triage,0.0,local_offline_fallback,2026-12-30T12:32:57.804173+00:00
+INC0004124,awaiting_clarification,P3,480,Unknown,Service Desk Triage,0.0,local_offline_fallback,2026-12-30T12:32:57.785920+00:00
+INC0004122,escalated,P1,15,Identity and Access Management,Identity and Access Management,0.95,local_offline_fallback,2026-12-30T12:32:57.755604+00:00
+INC0004121,escalated,P1,15,Cloud / Infrastructure,Cloud / Infrastructure,0.93,local_offline_fallback,2026-12-30T12:32:57.717188+00:00
+INC0004120,escalated,P1,15,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:57.669806+00:00
+INC0004119,escalated,P1,15,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:57.603681+00:00
+INC0004118,escalated,P1,15,Identity and Access Management,Identity and Access Management,0.95,local_offline_fallback,2026-12-30T12:32:57.561909+00:00
+INC0004117,escalated,P1,15,Security / Phishing,Security Operations,0.97,local_offline_fallback,2026-12-30T12:32:57.523522+00:00
+INC0004116,escalated,P1,15,Identity and Access Management,Identity and Access Management,0.95,local_offline_fallback,2026-12-30T12:32:57.489544+00:00
+INC0004115,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:57.447235+00:00
+INC0004114,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.95,local_offline_fallback,2026-12-30T12:32:57.375668+00:00
+INC0004113,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:57.338142+00:00
+INC0004112,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:57.299827+00:00
+INC0004111,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:57.257740+00:00
+INC0004110,auto_resolved,P3,480,Printing and Peripherals,End-User Computing,0.94,local_offline_fallback,2026-12-30T12:32:57.215218+00:00
+INC0004109,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:57.152490+00:00
+INC0004108,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:57.120445+00:00
+INC0004107,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.94,local_offline_fallback,2026-12-30T12:32:57.081487+00:00
+INC0004106,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.95,local_offline_fallback,2026-12-30T12:32:57.038765+00:00
+INC0004105,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.95,local_offline_fallback,2026-12-30T12:32:56.996665+00:00
+INC0004104,auto_resolved,P3,480,Email and Collaboration,Messaging and Collaboration,0.95,local_offline_fallback,2026-12-30T12:32:56.939015+00:00
+INC0004103,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:56.903715+00:00
+INC0004102,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:56.861429+00:00
+INC0004101,auto_resolved,P2,60,Network / VPN,Network Operations,0.95,local_offline_fallback,2026-12-30T12:32:56.818360+00:00

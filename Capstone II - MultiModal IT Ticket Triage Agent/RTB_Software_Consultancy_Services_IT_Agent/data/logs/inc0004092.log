@@ -1,0 +1,2 @@
+2026-12-29 10:15:02 WARN vpn_client: Tunnel keepalive missed (rtb-vpn-01)
+2026-12-29 10:15:04 INFO vpn_client: State=Disconnected

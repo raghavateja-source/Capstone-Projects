@@ -1,0 +1,86 @@
+{
+  "vpn_gateway": {
+    "record_id": "STS-VPN-20261229-01",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:00:00Z",
+    "notes": "All regional VPN concentrators healthy."
+  },
+  "vpn_gateway_west": {
+    "record_id": "STS-VPNW-20261229-02",
+    "status": "degraded",
+    "incident_id": "INC-901",
+    "last_updated": "2026-12-29T10:18:00Z",
+    "notes": "Intermittent split-tunnel drops on West edge nodes."
+  },
+  "gitlab_internal": {
+    "record_id": "STS-GIT-20261229-03",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:19:00Z",
+    "notes": "Healthy internally; requires active VPN outside corporate LAN."
+  },
+  "sso_portal": {
+    "record_id": "STS-SSO-20261229-04",
+    "status": "outage",
+    "incident_id": "INC-904",
+    "last_updated": "2026-12-29T10:21:00Z",
+    "notes": "Active P1 authentication gateway timeout affecting Release & Telemetry Portal."
+  },
+  "exchange_online": {
+    "record_id": "STS-EX-20261229-05",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:30:00Z",
+    "notes": "Operational; no active incidents."
+  },
+  "teams_collab": {
+    "record_id": "STS-TM-20261229-06",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:32:00Z",
+    "notes": "Operational."
+  },
+  "print_service": {
+    "record_id": "STS-PR-20261229-07",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:35:00Z",
+    "notes": "Central print server operational."
+  },
+  "erp_billing": {
+    "record_id": "STS-ERP-20261229-08",
+    "status": "outage",
+    "incident_id": "INC-908",
+    "last_updated": "2026-12-29T10:40:00Z",
+    "notes": "Database failover in progress on billing cluster."
+  },
+  "backup_vault": {
+    "record_id": "STS-BKP-20261229-09",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-29T10:45:00Z",
+    "notes": "User OneDrive snapshot vault healthy; prod DB restores require CAB/engineer approval."
+  },
+  "salesforce_crm": {
+    "record_id": "STS-SF-20261229-09",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-30T09:00:00Z",
+    "notes": "Salesforce CRM operational."
+  },
+  "sap_erp": {
+    "record_id": "STS-SAP-20261229-10",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-30T09:00:00Z",
+    "notes": "SAP S/4HANA operational; individual role/dump issues handled per ticket."
+  },
+  "linux_ssh_server": {
+    "record_id": "STS-SSH-20261229-11",
+    "status": "operational",
+    "incident_id": null,
+    "last_updated": "2026-12-30T09:00:00Z",
+    "notes": "SSH daemon operational on managed Linux hosts."
+  }
+}
