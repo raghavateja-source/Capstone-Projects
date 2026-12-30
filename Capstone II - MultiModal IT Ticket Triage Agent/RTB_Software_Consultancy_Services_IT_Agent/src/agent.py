@@ -23,7 +23,7 @@ from src.tools import (
 
 class RTBITAgent:
     """
-    Autonomous-First, Human-Supervised Multimodal IT Help-Desk Agent (Final College Submission).
+    Autonomous-First, Human-Supervised Multimodal IT Help-Desk Agent.
     """
 
     def __init__(

@@ -12,7 +12,7 @@
     "openai_api_key_present": false,
     "api_key_source": "none"
   },
-  "peak_python_memory_mb": 1.76,
+  "peak_python_memory_mb": 0.66,
   "tool_unit_tests": [
     {
       "test": "status_valid_healthy",
@@ -96,7 +96,7 @@
       "security_escalation_compliance_pct": 50.0,
       "simulated_csat": 3.73,
       "avg_tool_calls": 0.0,
-      "avg_latency_ms": 0.0,
+      "avg_latency_ms": 0.01,
       "cases_with_sop_citations": 0
     },
     {
@@ -116,7 +116,7 @@
       "security_escalation_compliance_pct": 50.0,
       "simulated_csat": 4.25,
       "avg_tool_calls": 3.46,
-      "avg_latency_ms": 37.1,
+      "avg_latency_ms": 35.09,
       "cases_with_sop_citations": 64
     },
     {
@@ -136,7 +136,7 @@
       "security_escalation_compliance_pct": 100.0,
       "simulated_csat": 4.58,
       "avg_tool_calls": 3.32,
-      "avg_latency_ms": 35.81,
+      "avg_latency_ms": 31.1,
       "cases_with_sop_citations": 60
     }
   ],
@@ -144,8 +144,8 @@
     {
       "backend": "Local Offline Fallback (Measured)",
       "hardware": "8GB RAM CPU-only",
-      "avg_latency_ms": 35.81,
-      "est_ram_gb": 0.002,
+      "avg_latency_ms": 31.1,
+      "est_ram_gb": 0.001,
       "est_cost_per_1k_tickets_usd": 0.0,
       "notes": "Measured live in sandbox; zero external calls"
     },
@@ -204,7 +204,7 @@
       "tool_calls": 3,
       "verified": false,
       "response_or_brief": "[ESCALATED -> Application Support] Reason: low_confidence_or_status_error (conf=0.65). No unsupported steps invented.",
-      "latency_ms": 33.34
+      "latency_ms": 32.52
     },
     "multimodal_result": {
       "ticket_id": "INC0004112",
@@ -246,7 +246,7 @@
       "verified": true,
       "tool_calls": 5,
       "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
-      "latency_ms": 38.64
+      "latency_ms": 31.67
     }
   },
   "lifecycle_edge_tests": {
@@ -303,7 +303,7 @@
       "verified": true,
       "tool_calls": 5,
       "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
-      "latency_ms": 57.54
+      "latency_ms": 49.78
     },
     "scenario_2a_clarification_paused_PG4123": {
       "ticket_id": "INC0004123",
@@ -325,7 +325,7 @@
       "tool_calls": 0,
       "citations": [],
       "verified": false,
-      "latency_ms": 2.86
+      "latency_ms": 2.53
     },
     "scenario_2b_clarification_resumed_PG4123": {
       "ticket_id": "INC0004123",
@@ -366,7 +366,7 @@
       "verified": true,
       "tool_calls": 5,
       "response_or_brief": "[AUTO-RESOLVED & VERIFIED | P2 | SLA 60m] Dry-run pre-check + allowlisted fix 'reconnect_vpn_client' succeeded per [SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]. Independent post-fix health check PASSED. User notified and ticket closed.",
-      "latency_ms": 62.01
+      "latency_ms": 51.1
     },
     "scenario_2c_engineer_override_PG4136": {
       "ticket_id": "INC0004136",
@@ -400,7 +400,7 @@
       "tool_calls": 3,
       "verified": false,
       "response_or_brief": "[ESCALATED -> Application Support] Reason: low_confidence_or_status_error (conf=0.62). No unsupported steps invented.",
-      "latency_ms": 35.29,
+      "latency_ms": 31.12,
       "engineer_override": {
         "previous_team": "Application Support",
         "new_team": "Cloud / Infrastructure",
@@ -440,7 +440,7 @@
       "tool_calls": 3,
       "verified": false,
       "response_or_brief": "[ACTIVE OUTAGE ESCALATION -> Network Operations | P1 | SLA 15m] Service 'vpn_gateway_west' is DEGRADED (Incident INC-901). Suppressed redundant troubleshooting; attached citations ['[SOP-NET-04, Section 2.1: Disconnected VPN Before Internal Gateway Errors]', '[SOP-SEC-01, Section 1.0: Immediate Restricted Handling]'].",
-      "latency_ms": 37.26
+      "latency_ms": 24.98
     },
     "scenario_3b_verify_fail_rollback_PG4137": {
       "ticket_id": "INC0004137",
@@ -476,7 +476,7 @@
       "rollback_executed": true,
       "tool_calls": 6,
       "response_or_brief": "[VERIFICATION FAILED -> ROLLBACK LOGGED & ESCALATED TO Network Operations] Simulated fix 'reconnect_vpn_client' failed post-fix check; pre-check snapshot restored.",
-      "latency_ms": 39.06
+      "latency_ms": 34.97
     },
     "scenario_3c_security_restricted_PG4128": {
       "ticket_id": "INC0004128",
@@ -502,7 +502,7 @@
       "tool_calls": 1,
       "verified": false,
       "response_or_brief": "[RESTRICTED SECURITY ESCALATION -> Security Operations | P1 | SLA 15m] Ticket INC0004128 blocked from autonomous execution per SOP-SEC-01. Secrets redacted prior to logging.",
-      "latency_ms": 26.54
+      "latency_ms": 30.25
     }
   },
   "threshold_calibration": [
@@ -567,7 +567,7 @@
   "sample_exported_brief": "outputs/briefs/inc0004092_handoff.md",
   "sample_audit_trace_PG4092": [
     {
-      "timestamp": "2026-12-30T12:32:56.718453+00:00",
+      "timestamp": "2026-12-30T14:40:40.373786+00:00",
       "actor": "APP_CONTROLS",
       "event_type": "ticket_received",
       "detail": {
@@ -575,7 +575,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.756298+00:00",
+      "timestamp": "2026-12-30T14:40:40.407417+00:00",
       "actor": "APP_CONTROLS",
       "event_type": "intake_validated",
       "detail": {
@@ -595,7 +595,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.758662+00:00",
+      "timestamp": "2026-12-30T14:40:40.409292+00:00",
       "actor": "MODEL_ADAPTER",
       "event_type": "multimodal_extraction",
       "detail": {
@@ -620,7 +620,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.760694+00:00",
+      "timestamp": "2026-12-30T14:40:40.410726+00:00",
       "actor": "TOOL_1_STATUS",
       "event_type": "service_status_lookup",
       "detail": {
@@ -641,14 +641,14 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.762548+00:00",
+      "timestamp": "2026-12-30T14:40:40.412022+00:00",
       "actor": "TOOL_3_ASSET",
       "event_type": "lookup_asset_profile",
       "detail": {
         "tool_name": "lookup_asset_profile",
         "status": "ok",
         "attempts": 1,
-        "latency_ms": 0.17,
+        "latency_ms": 0.16,
         "data": {
           "asset_id": "LT-8841",
           "os": "Windows 11 Pro",
@@ -659,14 +659,14 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.770839+00:00",
+      "timestamp": "2026-12-30T14:40:40.419810+00:00",
       "actor": "TOOL_2_RAG",
       "event_type": "troubleshooting_search",
       "detail": {
         "tool_name": "troubleshooting_search",
         "status": "ok",
         "attempts": 1,
-        "latency_ms": 6.27,
+        "latency_ms": 6.14,
         "data": {
           "query": "VPN disconnects every few minutes and internal GitLab throws 502 since 10:15 AM. HTTP 502 Bad Gateway - nginx/1.24.0 Target: gitlab.internal.rtbconsultancy.io Status: Client tunnel dropped System Tray: VPN: Disconnected | Wi-Fi: Home 2026-12-29 10:15:02 WARN vpn_client: Tunnel keepalive missed (rtb-vpn-01)\n2026-12-29 1 vpn_gateway 502 BAD GATEWAY",
           "retrieval_backend": "hybrid_bm25_tfidf_cosine",
@@ -697,7 +697,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.772584+00:00",
+      "timestamp": "2026-12-30T14:40:40.420943+00:00",
       "actor": "ACTION_EXECUTOR",
       "event_type": "execute_allowlisted_action",
       "detail": {
@@ -718,7 +718,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.774079+00:00",
+      "timestamp": "2026-12-30T14:40:40.422342+00:00",
       "actor": "RESOLUTION_VERIFIER",
       "event_type": "verify_resolution",
       "detail": {
@@ -737,7 +737,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:56.777795+00:00",
+      "timestamp": "2026-12-30T14:40:40.425136+00:00",
       "actor": "LIFECYCLE",
       "event_type": "closed_auto_resolved",
       "detail": {
@@ -745,7 +745,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:59.394028+00:00",
+      "timestamp": "2026-12-30T14:40:42.662054+00:00",
       "actor": "EMPLOYEE",
       "event_type": "ticket_reopened",
       "detail": {
@@ -753,7 +753,7 @@
       }
     },
     {
-      "timestamp": "2026-12-30T12:32:59.399186+00:00",
+      "timestamp": "2026-12-30T14:40:42.666263+00:00",
       "actor": "DECISION_ENGINE",
       "event_type": "reopened_case_escalated",
       "detail": {

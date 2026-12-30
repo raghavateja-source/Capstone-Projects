@@ -16,7 +16,7 @@ from src.model_adapter import find_tesseract_binary
 
 st.set_page_config(page_title="RTB Software Consultancy Services — ServiceNow IT Agent", layout="wide")
 st.title("RTB Software Consultancy Services — Autonomous Multimodal ServiceNow IT Agent")
-st.caption("Hardware-Adaptive (8GB/16GB) Local-Default Triage Console | Student: Raghava Teja Battina (Domain 6)")
+st.caption("Hardware-Adaptive (8GB/16GB) Local-Default Triage Console | Raghava Teja Battina (Domain 6)")
 
 tess_bin = find_tesseract_binary()
 session_api_key: str | None = None
